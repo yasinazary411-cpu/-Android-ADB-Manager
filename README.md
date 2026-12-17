@@ -1,17 +1,27 @@
 # Android ADB Manager
 
-**Android ADB Manager** is a Windows application that allows you to manage Android devices through Android Debug Bridge (ADB) using a simple and user-friendly graphical interface.
+A simple and powerful Windows GUI application for managing Android devices using Android Debug Bridge (ADB).
+
+## Download
+
+### Latest Version: v1.0.0
+
+**[Download Android ADB Manager for Windows](https://github.com/yasinazary411-cpu/-Android-ADB-Manager/releases/download/1.0.0/Android.Adb.Manager.setup.exe)**
+
+[View All Releases](https://github.com/yasinazary411-cpu/-Android-ADB-Manager/releases)
+
+Installer size: 71.8 MB
 
 ## Features
 
-- **Android Device Management** – Manage connected Android devices.
-- **ADB Connection** – Connect and communicate with Android devices using ADB.
-- **Device Information** – View information about connected devices.
-- **Screen Resolution Management** – View and change Android screen resolution.
-- **Reboot Device** – Restart connected Android devices.
-- **Install APK** – Install APK files directly from Windows.
-- **USB Debugging Guide** – Instructions for enabling Developer Options and USB Debugging.
-- **Windows System Tray** – Minimize the application to the Windows system tray for convenient access.
+- Android Device Management
+- ADB Connection
+- Device Information
+- Screen Resolution Management
+- Reboot Device
+- Install APK
+- USB Debugging Guide
+- Windows System Tray
 
 ## Requirements
 
@@ -19,33 +29,28 @@
 - Android device
 - USB cable
 - USB Debugging enabled
-- ADB (Android Debug Bridge)
 
 ## How to Connect Your Android Device
 
-1. Open **Settings** on your Android device.
-2. Go to **About Phone**.
-3. Tap **Build Number** seven times to enable Developer Options.
-4. Open **Developer Options**.
-5. Enable **USB Debugging**.
-6. Connect your phone to your computer using a USB cable.
-7. Accept the USB debugging authorization prompt on your phone.
+1. Open Settings on your Android phone.
+2. Go to About Phone.
+3. Tap Build Number seven times.
+4. Open Developer Options.
+5. Enable USB Debugging.
+6. Connect your phone to your PC.
+7. Accept the USB debugging authorization prompt.
 8. Launch Android ADB Manager.
 
 ## Installation
 
-1. Download the latest installer from the [Releases](../../releases) page.
-2. Run the setup file.
+1. Download the installer.
+2. Run `Android.Adb.Manager.setup.exe`.
 3. Follow the installation instructions.
 4. Launch Android ADB Manager.
 
-## Screenshots
-
-Screenshots will be added soon.
-
 ## Developer
 
-- **GitHub:** [@yasinazary411-cpu](https://github.com/yasinazary411-cpu)
+GitHub: [@yasinazary411-cpu](https://github.com/yasinazary411-cpu)
 
 ## License
 
@@ -53,4 +58,4 @@ License information will be added later.
 
 ---
 
-**Android ADB Manager – Simple and convenient Android device management on Windows.**
+**Android ADB Manager – Manage your Android device easily from Windows.**
