@@ -59,3 +59,8 @@ License information will be added later.
 ---
 
 **Android ADB Manager – Manage your Android device easily from Windows.**
+## Screenshots
+
+### Main Interface
+
+![Android ADB Manager Main Interface](main.png)
